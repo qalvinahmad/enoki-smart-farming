@@ -39,6 +39,11 @@ Taken from the web demo. All values are sample data.
 
 React, Vite, Supabase, Expo / React Native, Turborepo, Vercel.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The source code is private.
